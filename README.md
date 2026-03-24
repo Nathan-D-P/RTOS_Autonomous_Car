@@ -1,6 +1,6 @@
 # ES2_exercice2_V1.1 — Arduino FreeRTOS Autonomous Robot
 
-**Author:** Daniel Dixneuf  
+**Professor:** Daniel Dixneuf  
 **Date:** 8 December 2021  
 **Platform:** Arduino Mega 2560 | **RTOS:** Arduino FreeRTOS
 
